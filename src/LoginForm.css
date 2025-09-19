@@ -1,0 +1,168 @@
+body {
+    margin: 0;
+    padding: 0; 
+    height: 100vh;
+    display: flex;
+    justify-content: center; /* căn ngang */
+    align-items: center;     /* căn dọc */
+    background-color: #f0f0f0;
+}
+
+.login-container {
+    display: flex;
+    height: 620px;
+    width: 1200px;
+    margin: 0 auto;
+    border-radius: 50px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    background: #fff;
+}
+
+.card-left, .card-right {
+    flex: 0 0 50%;
+}
+
+/* trái */
+.card-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+    gap: 10px;
+    background-color: #fff;
+}
+
+/* phải */
+.card-right {
+    background-color: aquamarine;
+    background-size: cover;
+    background-position: center;
+}
+
+/* header text */
+.header-text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.header-text h1 {
+    font-size: 2em;
+    margin: 0;
+    color: #007bff; /* Login xanh */
+}
+
+.header-text h2 {
+    margin: 0;
+}
+
+.header-text p {
+    margin: 0;
+    color: gray;
+}
+
+/* nhóm nút toggle sign in/up */
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    padding: 5px;
+    width: 600px;
+}
+
+.button-group button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 1em;
+    border-radius: 50px;
+    transition: background-color 0.3s ease;
+}
+
+.button-group button.active {
+    background-color: #007bff;
+    color: white;
+}
+
+/* form login */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    gap: 10px;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 50px;
+}
+
+.login-form button {
+    background-color: #007bff;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    width: 600px;
+}
+
+/* remember + forgot */
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.remember-forgot label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+}
+
+/* chữ OR */
+.or {
+    text-align: center;
+    width: 100%;
+    margin: 2px 0;
+    font-weight: bold;
+    color: #666;
+}
+
+/* nút Apple */
+.btn-apple {
+    background-color: #000;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    width: 600px;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+/* nút Google */
+.btn-google {
+    background-color: #fff;
+    color: #000;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    cursor: pointer;
+    width: 600px;
+    font-size: 16px;
+    font-weight: 500;
+}
